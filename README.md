@@ -12,4 +12,4 @@ assert horizontal.normalize(490) == 0.0
 assert horizontal.normalize(910) == 1.0
 ```
 
-The migration source is [squirelworks/international-squirrel-machines at `98f5c515602d6a5f3428cb543b7c2596f46ca887`](https://github.com/squirelworks/international-squirrel-machines/tree/98f5c515602d6a5f3428cb543b7c2596f46ca887/joystick). CI compares the calibration module byte for byte and runs the same calibration checks against both clean checkouts.
+The migration source is [squirelworks/international-squirrel-machines at `1e7f6c93bb9fa88a6060b67d5cb8532861da5914`](https://github.com/squirelworks/international-squirrel-machines/tree/1e7f6c93bb9fa88a6060b67d5cb8532861da5914/joystick). CI compares the calibration module byte for byte and runs the same calibration checks against both clean checkouts.
